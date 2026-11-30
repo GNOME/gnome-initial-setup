@@ -5,82 +5,78 @@
 # Josep Sànchez <papapep@gmx.com>, 2013.
 # Jordi Mas <jmas@softcatala.org>, 2015-2016
 # Jordi Serratosa <jordis@softcatala.cat>, 2017.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-initial-setup master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-initial-setup/"
-"issues\n"
-"POT-Creation-Date: 2017-09-10 06:12+0000\n"
-"PO-Revision-Date: 2017-07-11 19:31+0200\n"
+"issues/\n"
+"POT-Creation-Date: 2026-11-25 13:08+0000\n"
+"PO-Revision-Date: 2026-11-30 09:59+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 1.8.11\n"
+"X-Generator: Minairó 1.16.0\n"
 
-#: ../data/gnome-initial-setup.desktop.in.in.h:1
-#: ../data/gnome-initial-setup-first-login.desktop.in.in.h:1
+#: data/gnome-initial-setup.desktop.in.in:2
+#: gnome-initial-setup/gis-driver.c:861
 msgid "Initial Setup"
 msgstr "Configuració inicial"
 
-#: ../gnome-initial-setup/gis-assistant.c:396
+#: gnome-initial-setup/gis-assistant.c:393
 msgid "_Next"
 msgstr "_Següent"
 
-#: ../gnome-initial-setup/gis-assistant.c:397
-msgid "_Accept"
-msgstr "_Accepta"
-
-#: ../gnome-initial-setup/gis-assistant.c:398
+#: gnome-initial-setup/gis-assistant.c:394
 msgid "_Skip"
 msgstr "_Omet"
 
-#: ../gnome-initial-setup/gis-assistant.c:399
+#: gnome-initial-setup/gis-assistant.c:395
 msgid "_Previous"
 msgstr "A_nterior"
 
-#: ../gnome-initial-setup/gis-assistant.c:400
+#: gnome-initial-setup/gis-assistant.c:396
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:263
 msgid "_Cancel"
 msgstr "_Cancel·la"
 
-#: ../gnome-initial-setup/gnome-initial-setup.c:217
+#: gnome-initial-setup/gnome-initial-setup.c:280
 msgid "Force existing user mode"
 msgstr "Força el mode d'usuari existent"
 
-#: ../gnome-initial-setup/gnome-initial-setup.c:223
+#: gnome-initial-setup/gnome-initial-setup.c:294
 msgid "— GNOME initial setup"
 msgstr "— Configuració inicial del GNOME"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page.c:242
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.ui.h:2
-msgid "About You"
-msgstr "Quant a vós"
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:181
+msgid "Failed to cache account"
+msgstr "S'ha produït un error en guardar el compte"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.c:182
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:231
 msgid "Failed to register account"
 msgstr "S'ha produït un error en registrar el compte"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.c:376
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:420
 msgid "No supported way to authenticate with this domain"
 msgstr "No hi ha cap manera compatible per autenticar-se amb este domini"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.c:416
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:459
 msgid "Failed to join domain"
 msgstr "S'ha produït un error en unir-se al domini"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.c:484
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:526
 msgid "Failed to log into domain"
 msgstr "S'ha produït un error en iniciar la sessió al domini"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:1
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:12
 msgid "Enterprise Login"
 msgstr "Entrada corporativa"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:2
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:13
 msgid ""
 "Enterprise login allows an existing centrally managed user account to be "
 "used on this device. You can also use this account to access company "
@@ -90,375 +86,447 @@ msgstr ""
 "centralitzada en este dispositiu. També podeu utilitzar el compte per "
 "accedir a recursos de l'empresa a Internet."
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:3
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:27
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:162
 msgid "_Domain"
 msgstr "_Domini"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:4
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.ui.h:5
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:40
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:88
 msgid "_Username"
 msgstr "Nom d'_usuari"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:5
-#: ../gnome-initial-setup/pages/password/gis-password-page.ui.h:3
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:53
+#: gnome-initial-setup/pages/password/gis-password-page.ui:31
 msgid "_Password"
 msgstr "Contrase_nya"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:6
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:108
 msgid "Enterprise domain or realm name"
 msgstr "Domini corporatiu o nom del regne"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:7
-msgid "C_ontinue"
-msgstr "C_ontinua"
-
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:8
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:135
 msgid "Domain Administrator Login"
 msgstr "Entrada de l'administrador del domini"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:9
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:150
 msgid ""
 "In order to use enterprise logins, this computer needs to be enrolled in a "
 "domain. Please have your network administrator type the domain password "
 "here, and choose a unique computer name for your computer."
 msgstr ""
-"Per poder utilitzar entrades corporatives, este ordinador ha de formar "
-"part del domini. Demaneu a l'administrador de xarxa que introduïsca ací la "
+"Per poder utilitzar entrades corporatives, este ordinador ha de formar part "
+"del domini. Demaneu a l'administrador de xarxa que introduïsca ací la "
 "contrasenya de domini i trieu un nom d'ordinador únic per l'ordinador."
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:10
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:188
 msgid "_Computer"
 msgstr "_Ordinador"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:11
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:212
 msgid "Administrator _Name"
 msgstr "_Nom de l'administrador"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-enterprise.ui.h:12
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:236
 msgid "Administrator Password"
 msgstr "Contrasenya de l'administrador"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.c:203
-msgid "Please check the name and username. You can choose a picture too."
-msgstr "Comproveu el nom i el nom d'usuari. Podeu triar també una fotografia."
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:269
+msgid "C_ontinue"
+msgstr "C_ontinua"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.c:413
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:318
 msgid "We need a few details to complete setup."
 msgstr "Necessitem algunes dades per completar la configuració."
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.ui.h:1
-msgid "Avatar image"
-msgstr "Imatge d'avatar"
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:470
+#, c-format
+msgid "Failed to create user '%s': "
+msgstr "No s'ha pogut crear l'usuari «%s»: "
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.ui.h:3
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:526
+msgid "Failed to create parent user: "
+msgstr "No s'ha pogut crear l'usuari pare: "
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:575
+msgid "Administrator"
+msgstr "Administrador"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:27
+msgid "Change Avatar"
+msgstr "Canvieu l'avatar"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:45
+msgid "Remove Avatar"
+msgstr "Suprimeix l'avatar"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:63
+#: gnome-initial-setup/pages/account/gis-account-page.c:274
+msgid "About You"
+msgstr "Quant a vós"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:64
 msgid "Please provide a name and username. You can choose a picture too."
 msgstr "Introduïu un nom i nom d'usuari. Podeu triar també una fotografia."
 
-#: ../gnome-initial-setup/pages/account/gis-account-page-local.ui.h:4
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:74
 msgid "_Full Name"
 msgstr "_Nom complet"
 
-#: ../gnome-initial-setup/pages/account/gis-account-page.ui.h:1
-msgid "Set Up _Enterprise Login"
-msgstr "Configura l'_entrada corporativa"
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:121
+msgid "Set up _parental controls for this user"
+msgstr "_Establiu els controls parentals per a aquest usuari"
 
-#: ../gnome-initial-setup/pages/account/um-photo-dialog.c:246
-msgid "Disable image"
-msgstr "Inhabilita la imatge"
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:122
+msgid "For use by a parent or supervisor, who must set up their own password."
+msgstr ""
+"Per a ser usat per un adult, qui ha d'establir la seua pròpia contrasenya."
 
-#: ../gnome-initial-setup/pages/account/um-photo-dialog.c:264
-msgid "Take a photo…"
-msgstr "Fes una foto..."
+#: gnome-initial-setup/pages/account/gis-account-page.ui:32
+msgid "_Enterprise Login"
+msgstr "_Entrada corporativa"
 
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:310
+#: gnome-initial-setup/pages/account/gis-account-page.ui:41
+msgid "Go online to set up Enterprise Login."
+msgstr "Connecta't per a configurar l'entrada corporativa."
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:310
 msgid "Cannot automatically join this type of domain"
 msgstr "No es pot unir automàticament a este tipus de domini"
 
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:373
+#: gnome-initial-setup/pages/account/um-realm-manager.c:374
 #, c-format
 msgid "No such domain or realm found"
 msgstr "No s'ha trobat el domini o el regne"
 
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:782
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:796
+#: gnome-initial-setup/pages/account/um-realm-manager.c:788
+#: gnome-initial-setup/pages/account/um-realm-manager.c:802
 #, c-format
 msgid "Cannot log in as %s at the %s domain"
 msgstr "No s'ha pogut entrar com a %s al domini %s"
 
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:788
+#: gnome-initial-setup/pages/account/um-realm-manager.c:794
 msgid "Invalid password, please try again"
 msgstr "La contrasenya no és vàlida, torneu-ho a intentar"
 
-#: ../gnome-initial-setup/pages/account/um-realm-manager.c:801
+#: gnome-initial-setup/pages/account/um-realm-manager.c:807
 #, c-format
 msgid "Couldn’t connect to the %s domain: %s"
 msgstr "No s'ha pogut connectar al domini %s: %s"
 
-#: ../gnome-initial-setup/pages/account/um-utils.c:245
+#: gnome-initial-setup/pages/account/um-utils.c:145
 msgid "Sorry, that user name isn’t available. Please try another."
 msgstr "El nom d'usuari no està disponible. Proveu-ne un altre."
 
-#: ../gnome-initial-setup/pages/account/um-utils.c:248
+#: gnome-initial-setup/pages/account/um-utils.c:148
 #, c-format
 msgid "The username is too long."
 msgstr "El nom d'usuari és massa llarg."
 
-#: ../gnome-initial-setup/pages/account/um-utils.c:251
-msgid "The username cannot start with a “-”."
-msgstr "El nom d'usuari no pot començar amb «-»."
+#: gnome-initial-setup/pages/account/um-utils.c:151
+msgid "The username must start with a lower case letter from a-z."
+msgstr "El nom d'usuari ha de començar amb una lletra en minúscula d'a-z."
 
-#: ../gnome-initial-setup/pages/account/um-utils.c:254
+#: gnome-initial-setup/pages/account/um-utils.c:154
+msgid "That username isn’t available. Please try another."
+msgstr "El nom d'usuari no està disponible. Proveu-ne un altre."
+
+#: gnome-initial-setup/pages/account/um-utils.c:157
 msgid ""
-"The username should only consist of upper and lower case letters from a-z, "
-"digits and the following characters: . - _"
+"The username should only consist of lower case letters from a-z, digits, and "
+"the following characters: - _"
 msgstr ""
-"El nom d'usuari només ha de consistir en lletres majúscules i minúscules de "
-"la «a» a la «z», dígits i qualsevol dels caràcters següents: . - _"
+"El nom d'usuari només ha de tindre lletres minúscules d'a-z, dígits i els "
+"caràcters següents: - _"
 
-#: ../gnome-initial-setup/pages/account/um-utils.c:258
+#: gnome-initial-setup/pages/account/um-utils.c:161
 msgid "This will be used to name your home folder and can’t be changed."
 msgstr ""
 "Es farà servir per anomenar la vostra carpeta personal i no es pot canviar."
 
-#: ../gnome-initial-setup/pages/eulas/gis-eula-page.c:301
-#: ../gnome-initial-setup/pages/eulas/gis-eula-page.ui.h:1
-msgid "License Agreements"
-msgstr "Acords de llicència"
-
-#: ../gnome-initial-setup/pages/eulas/gis-eula-page.ui.h:2
-msgid ""
-"I have _agreed to the terms and conditions in this end user license "
-"agreement."
-msgstr "He _acceptat les condicions d'ús de la llicència d'usuari."
-
-#: ../gnome-initial-setup/pages/goa/gis-goa-page.c:87
-msgid "Add Account"
-msgstr "Afig un compte"
-
-#: ../gnome-initial-setup/pages/goa/gis-goa-page.c:336
-msgid "Online Accounts"
-msgstr "Comptes en línia"
-
-#: ../gnome-initial-setup/pages/goa/gis-goa-page.ui.h:1
-msgid "Connect Your Online Accounts"
-msgstr "Connecteu els vostres comptes en línia"
-
-#: ../gnome-initial-setup/pages/goa/gis-goa-page.ui.h:2
-msgid ""
-"Connect your accounts to easily access your email, online calendar, "
-"contacts, documents and photos."
-msgstr ""
-"Connecteu els vostres comptes per poder accedir fàcilment al correu, el "
-"calendari en línia, els contactes, els documents i les fotos."
-
-#: ../gnome-initial-setup/pages/goa/gis-goa-page.ui.h:3
-msgid ""
-"Accounts can be added and removed at any time from the Settings application."
-msgstr ""
-"Es poden afegir o suprimir comptes en qualsevol moment des de les "
-"preferències."
-
-#: ../gnome-initial-setup/pages/keyboard/cc-input-chooser.c:241
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:261
 msgid "Preview"
 msgstr "Previsualitza"
 
-#: ../gnome-initial-setup/pages/keyboard/cc-input-chooser.c:300
-#: ../gnome-initial-setup/pages/language/cc-language-chooser.c:225
-#: ../gnome-initial-setup/pages/region/cc-region-chooser.c:210
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:329
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:240
 msgid "More…"
 msgstr "Més…"
 
 #. Translators: a search for input methods or keyboard layouts
 #. * did not yield any results
 #.
-#: ../gnome-initial-setup/pages/keyboard/cc-input-chooser.c:322
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:351
 msgid "No inputs found"
 msgstr "No s'ha trobat cap font d'entrada"
 
-#: ../gnome-initial-setup/pages/keyboard/gis-keyboard-page.c:363
-#: ../gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui.h:1
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.c:502
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:16
 msgid "Typing"
 msgstr "Escriptura"
 
-#: ../gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui.h:2
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:17
 msgid "Select your keyboard layout or an input method."
 msgstr "Seleccioneu la disposició de teclat o un mètode d'entrada."
 
-#: ../gnome-initial-setup/pages/language/cc-language-chooser.c:241
+#: gnome-initial-setup/pages/keyboard/input-chooser.ui:8
+msgid "Search keyboards and input methods"
+msgstr "Cerca teclats i mètodes d'entrada"
+
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:260
 msgid "No languages found"
 msgstr "No s'ha trobat cap idioma"
 
-#: ../gnome-initial-setup/pages/language/gis-language-page.c:292
+#: gnome-initial-setup/pages/language/gis-language-page.c:274
+#: gnome-initial-setup/pages/language/gis-language-page.ui:14
 msgid "Welcome"
 msgstr "Vos donem la benvinguda"
+
+#: gnome-initial-setup/pages/language/gis-language-page.ui:41
+msgid "Select a language from the list, or search for a specific language."
+msgstr "Seleccioneu una llengua de la llista o cerqueu-ne una específica."
 
 #. Translators: This is meant to be a warm, engaging welcome message,
 #. * like greeting somebody at the door. If the exclamation mark is not
 #. * suitable for this in your language you may replace it.
 #.
-#: ../gnome-initial-setup/pages/language/gis-welcome-widget.c:123
+#: gnome-initial-setup/pages/language/gis-welcome-widget.c:131
 msgid "Welcome!"
 msgstr "Vos donem la benvinguda!"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.c:304
+#: gnome-initial-setup/pages/language/language-chooser.ui:11
+msgid "Search languages"
+msgstr "Cerca una llengua"
+
+#: gnome-initial-setup/pages/language/language-chooser.ui:21
+msgid "Available languages"
+msgstr "Llengües disponibles"
+
+#: gnome-initial-setup/pages/network/gis-network-page.c:333
 msgctxt "Wireless access point"
 msgid "Other…"
 msgstr "Altres…"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.c:363
+#: gnome-initial-setup/pages/network/gis-network-page.c:419
 msgid "Wireless networking is disabled"
 msgstr "La xarxa sense fil està inhabilitada"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.c:370
+#: gnome-initial-setup/pages/network/gis-network-page.c:426
 msgid "Checking for available wireless networks"
 msgstr "S'està comprovant si hi ha xarxes sense fil disponibles"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.c:662
+#: gnome-initial-setup/pages/network/gis-network-page.c:850
 msgid "Network"
 msgstr "Xarxa"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.ui.h:1
+#: gnome-initial-setup/pages/network/gis-network-page.ui:15
 msgid "Wi-Fi"
 msgstr "Xarxa sense fil"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.ui.h:2
+#: gnome-initial-setup/pages/network/gis-network-page.ui:16
 msgid ""
-"Connecting to the Internet will enable you to set the time, add your "
-"details, and enable you to access your email, calendar, and contacts. It is "
-"also necessary for enterprise login accounts."
+"Connecting to the internet helps you get new apps, information, and other "
+"upgrades. It also helps set the time and your location automatically."
 msgstr ""
-"La connexió a Internet vos permetrà establir l'hora, afegir detalls i accedir "
-"al vostre correu electrònic, calendari i contactes. També és necessària per "
-"als comptes d'entrada corporativa."
+"La connexió a Internet vos ajuda a obtindre noves aplicacions, informació, i "
+"altres actualitzacions. També ajuda a establir l'hora i la ubicació "
+"automàticament."
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.ui.h:3
+#: gnome-initial-setup/pages/network/gis-network-page.ui:57
 msgid "No wireless available"
 msgstr "No hi ha cap xarxa sense fil disponible"
 
-#: ../gnome-initial-setup/pages/network/gis-network-page.ui.h:4
+#: gnome-initial-setup/pages/network/gis-network-page.ui:70
 msgid "Turn On"
 msgstr "Activa"
 
-#: ../gnome-initial-setup/pages/password/gis-password-page.c:142
-msgid "The passwords do not match."
-msgstr "Les contrasenyes no coincideixen."
+#. Translators: The placeholder is the user’s full name.
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:106
+#, c-format
+msgid "Parental Controls for %s"
+msgstr "Controls parentals per %s"
 
-#: ../gnome-initial-setup/pages/password/gis-password-page.c:264
-msgid "Password"
-msgstr "Contrasenya"
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:108
+msgid "Set restrictions on what this user can run or install."
+msgstr ""
+"Establiu les restriccions del que aquest usuari pot executar o instal·lar."
 
-#: ../gnome-initial-setup/pages/password/gis-password-page.ui.h:1
-msgid "Set a Password"
-msgstr "Establiu la contrasenya"
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:215
+msgid "Parental Controls"
+msgstr "Controls parentals"
 
-#: ../gnome-initial-setup/pages/password/gis-password-page.ui.h:2
+#. Translators: The placeholder is for the user’s full name.
+#: gnome-initial-setup/pages/password/gis-password-page.c:98
+#, c-format
+msgid "Set a Password for %s"
+msgstr "Establiu la contrasenya per %s"
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:100
 msgid "Be careful not to lose your password."
 msgstr "Tingueu cura de no perdre la contrasenya."
 
-#: ../gnome-initial-setup/pages/password/gis-password-page.ui.h:4
-msgid "_Confirm"
-msgstr "_Confirma"
+#: gnome-initial-setup/pages/password/gis-password-page.c:105
+msgid "Set a Parent Password"
+msgstr "Establiu la contrasenya parental"
 
-#: ../gnome-initial-setup/pages/password/pw-utils.c:81
+#. Translators: The placeholder is the full name of the child user on the system.
+#: gnome-initial-setup/pages/password/gis-password-page.c:107
+#, c-format
+msgid "This password will control access to the parental controls for %s."
+msgstr "Aquesta contrasenya controlarà l'accés als controls parentals per %s."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:301
+#, c-format
+msgid "Password strength: %s."
+msgstr "Força de la contrasenya: %s."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:327
+#: gnome-initial-setup/pages/password/gis-password-page.c:329
+msgid "The passwords do not match."
+msgstr "Les contrasenyes no coincideixen."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:502
+msgid "Password"
+msgstr "Contrasenya"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:71
+msgid "_Confirm Password"
+msgstr "_Confirma la contrasenya"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:98
+msgid "Password _Hint"
+msgstr "_Pista per la contrasenya"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:109
+msgid "Password hint will be shown in case you forget your password."
+msgstr ""
+"La pista per la contrasenya vos serà mostrada en cas que oblideu la vostra "
+"contrasenya."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:81
 msgctxt "Password hint"
 msgid "The new password needs to be different from the old one."
 msgstr "La contrasenya nova ha de ser diferent de la vella."
 
-#: ../gnome-initial-setup/pages/password/pw-utils.c:83
-msgctxt "Password hint"
-msgid "Try changing some letters and numbers."
-msgstr "Canvieu algunes lletres i números."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:85
-#: ../gnome-initial-setup/pages/password/pw-utils.c:93
-msgctxt "Password hint"
-msgid "Try changing the password a bit more."
-msgstr "Canvieu la contrasenya una mica més."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:87
-msgctxt "Password hint"
-msgid "A password without your user name would be stronger."
-msgstr "Una contrasenya sense el vostre nom d'usuari seria més segura."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:89
-msgctxt "Password hint"
-msgid "Try to avoid using your name in the password."
-msgstr "Eviteu l'ús del vostre nom a la contrasenya."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:91
-msgctxt "Password hint"
-msgid "Try to avoid some of the words included in the password."
-msgstr "Eviteu algunes de les paraules incloses a la contrasenya."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:95
-msgctxt "Password hint"
-msgid "Try to avoid common words."
-msgstr "Eviteu utilitzar paraules comunes."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:97
-msgctxt "Password hint"
-msgid "Try to avoid reordering existing words."
-msgstr "Eviteu reordenar paraules existents."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:99
-msgctxt "Password hint"
-msgid "Try to use more numbers."
-msgstr "Utilitzeu més nombres."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:101
-msgctxt "Password hint"
-msgid "Try to use more uppercase letters."
-msgstr "Utilitzeu més lletres majúscules."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:103
-msgctxt "Password hint"
-msgid "Try to use more lowercase letters."
-msgstr "Utilitzeu més lletres minúscules."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:105
-msgctxt "Password hint"
-msgid "Try to use more special characters, like punctuation."
-msgstr "Utilitzeu més caràcters especials, com ara signes de puntuació."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:107
-msgctxt "Password hint"
-msgid "Try to use a mixture of letters, numbers and punctuation."
-msgstr "Utilitzeu una combinació de lletres, nombres i signes de puntuació."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:109
-msgctxt "Password hint"
-msgid "Try to avoid repeating the same character."
-msgstr "Eviteu repetir el mateix caràcter."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:111
+#: gnome-initial-setup/pages/password/pw-utils.c:83
 msgctxt "Password hint"
 msgid ""
-"Try to avoid repeating the same type of character: you need to mix up "
-"letters, numbers and punctuation."
+"This password is very similar to your last one. Try changing some letters "
+"and numbers."
 msgstr ""
-"Eviteu repetir el mateix tipus de caràcter: combineu lletres, números i "
-"signes de puntuació."
+"Aquesta contrasenya és molt semblant a l'última. Canvieu algunes lletres i "
+"números."
 
-#: ../gnome-initial-setup/pages/password/pw-utils.c:113
-msgctxt "Password hint"
-msgid "Try to avoid sequences like 1234 or abcd."
-msgstr "Eviteu emprar seqüències com ara 1234 o abcd."
-
-#: ../gnome-initial-setup/pages/password/pw-utils.c:115
+#: gnome-initial-setup/pages/password/pw-utils.c:85
+#: gnome-initial-setup/pages/password/pw-utils.c:93
 msgctxt "Password hint"
 msgid ""
-"Password needs to be longer. Try to add more letters, numbers and "
+"This password is very similar to your last one. Try changing the password a "
+"bit more."
+msgstr ""
+"Aquesta contrasenya és molt semblant a l'última. Canvieu la contrasenya una "
+"mica més."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:87
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. A password without your user name would be stronger."
+msgstr ""
+"Aquesta contrasenya és feble. Una contrasenya sense el vostre nom d'usuari "
+"seria més segura."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:89
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid using your name in the password."
+msgstr ""
+"Aquesta contrasenya és feble. Eviteu l'ús del vostre nom a la contrasenya."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:91
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to avoid some of the words included in the "
+"password."
+msgstr ""
+"Aquesta contrasenya és feble. Eviteu algunes de les paraules incloses a la "
+"contrasenya."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:95
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid common words."
+msgstr "Aquesta contrasenya és feble. Eviteu utilitzar paraules comunes."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:97
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid reordering existing words."
+msgstr "Aquesta contrasenya és feble. Eviteu reordenar paraules existents."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:99
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more numbers."
+msgstr "Aquesta contrasenya és feble. Utilitzeu més nombres."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:101
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more uppercase letters."
+msgstr "Aquesta contrasenya és feble. Utilitzeu més lletres majúscules."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:103
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more lowercase letters."
+msgstr "Aquesta contrasenya és feble. Utilitzeu més lletres minúscules."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:105
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to use more special characters, like "
 "punctuation."
 msgstr ""
-"La contrasenya ha de ser més llarga. Afegiu més lletres, nombres i signes de "
+"Aquesta contrasenya és feble. Utilitzeu més caràcters especials, com ara "
+"signes de puntuació."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:107
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to use a mixture of letters, numbers and "
+"punctuation."
+msgstr ""
+"Aquesta contrasenya és feble. Intenteu utilitzar una combinació de lletres, "
+"nombres i signes de puntuació."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:109
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid repeating the same character."
+msgstr "Aquesta contrasenya és feble. Eviteu repetir el mateix caràcter."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:111
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to avoid repeating the same type of character: "
+"you need to mix up letters, numbers and punctuation."
+msgstr ""
+"Aquesta contrasenya és feble. Eviteu repetir el mateix tipus de caràcter: "
+"combineu lletres, números i signes de puntuació."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:113
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid sequences like 1234 or abcd."
+msgstr ""
+"Aquesta contrasenya és feble. Eviteu emprar seqüències com ara 1234 o abcd."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:115
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to add more letters, numbers and punctuation."
+msgstr ""
+"Aquesta contrasenya és feble. Afegiu més lletres, nombres i signes de "
 "puntuació."
 
-#: ../gnome-initial-setup/pages/password/pw-utils.c:117
+#: gnome-initial-setup/pages/password/pw-utils.c:117
 msgctxt "Password hint"
 msgid "Mix uppercase and lowercase and try to use a number or two."
 msgstr "Combineu majúscules i minúscules i empreu un o dos nombres."
 
-#: ../gnome-initial-setup/pages/password/pw-utils.c:119
+#: gnome-initial-setup/pages/password/pw-utils.c:119
 msgctxt "Password hint"
 msgid ""
 "Adding more letters, numbers and punctuation will make the password stronger."
@@ -466,97 +534,164 @@ msgstr ""
 "Si hi afegiu més lletres, nombres i signes de puntuació encara serà més "
 "segura."
 
-#. Translators: the parameter here is the name of a distribution,
-#. * like "Fedora" or "Ubuntu". It falls back to "GNOME" if we can't
-#. * detect any distribution.
+#. TRANSLATORS: this string describes a password as being poor
+#: gnome-initial-setup/pages/password/pw-utils.c:146
+msgid "poor"
+msgstr "molt baixa"
+
+#. TRANSLATORS: this string describes a password as being weak
+#: gnome-initial-setup/pages/password/pw-utils.c:150
+msgid "weak"
+msgstr "baixa"
+
+#. TRANSLATORS: this string describes a password as being strong
+#: gnome-initial-setup/pages/password/pw-utils.c:154
+#: gnome-initial-setup/pages/password/pw-utils.c:157
+msgid "strong"
+msgstr "forta"
+
+#. TRANSLATORS: this string describes a password as being excellent
+#: gnome-initial-setup/pages/password/pw-utils.c:161
+msgid "excellent"
+msgstr "excel·lent"
+
+#. Translators: the first parameter here is the name of a distribution,
+#. * like "Fedora" or "Ubuntu".
 #.
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:110
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:71
 #, c-format
 msgid ""
-"Sending reports of technical problems helps us to improve %s. Reports are "
-"sent anonymously and are scrubbed of personal data."
+"Sends technical reports that do not contain personal information. Data is "
+"collected by %1$s (<a href='%2$s'>privacy policy</a>)."
 msgstr ""
-"Enviar informes de problemes tècnics ajuda a millorar %s. Els informes "
-"s'envien anònimament i sense dades personals."
+"Envia informes tècnics que no contenen informació personal. %1$s recull "
+"dades (<a href='%2$s'>política de privadesa</a>)."
 
 #. Translators: the parameter here is the name of a distribution,
-#. * like "Fedora" or "Ubuntu". It falls back to "GNOME" if we can't
-#. * detect any distribution.
+#. * like "Fedora" or "Ubuntu".
 #.
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:120
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:83
 #, c-format
-msgid "Problem data will be collected by %s:"
-msgstr "Les dades del problema seran recopilades per %s:"
+msgid ""
+"Sends technical reports that do not contain personal information. Data is "
+"collected by %s."
+msgstr ""
+"Envia informes tècnics que no contenen informació personal. Les dades són "
+"recollides per %s."
 
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:121
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:181
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:256
-msgid "Privacy Policy"
-msgstr "Política de privadesa"
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:126
+msgid "Allows apps to determine your geographical location."
+msgstr "Permet a les aplicacions determinar la vostra ubicació geogràfica."
 
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:181
-msgid "Uses Mozilla Location Service:"
-msgstr "S'utilitza el servei d'ubicació de Mozilla:"
-
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.c:292
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.ui.h:1
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:172
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:15
 msgid "Privacy"
 msgstr "Privadesa"
 
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.ui.h:2
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:33
 msgid "Location Services"
 msgstr "Serveis d'ubicació"
 
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.ui.h:3
-msgid ""
-"Allows applications to determine your geographical location. An indication "
-"is shown when location services are in use."
-msgstr ""
-"Permet a les aplicacions determinar la posició geogràfica. Es mostra una "
-"indicació quan els serveis d'ubicació estan en ús."
-
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.ui.h:4
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:65
 msgid "Automatic Problem Reporting"
 msgstr "Informa de problemes automàticament"
 
-#: ../gnome-initial-setup/pages/privacy/gis-privacy-page.ui.h:5
-msgid ""
-"Privacy controls can be changed at any time from the Settings application."
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:97
+msgid "Privacy controls can be changed at any time from the Settings app."
 msgstr ""
 "Els controls de privadesa es poden canviar en qualsevol moment des de les "
 "preferències."
 
-#: ../gnome-initial-setup/pages/region/cc-region-chooser.c:228
-msgid "No regions found"
-msgstr "No s'ha trobat cap regió"
+#: gnome-initial-setup/pages/software/gis-software-page.c:127
+#: gnome-initial-setup/pages/software/gis-software-page.ui:11
+msgid "Third-Party Repositories"
+msgstr "Repositoris de tercers"
 
-#: ../gnome-initial-setup/pages/region/gis-region-page.c:226
-#: ../gnome-initial-setup/pages/region/gis-region-page.ui.h:1
-msgid "Region"
-msgstr "Regió"
+#: gnome-initial-setup/pages/software/gis-software-page.c:129
+#, c-format
+msgid ""
+"Third-party repositories provide access to additional software from selected "
+"<a href='%s'>external sources</a>, including popular apps and drivers that "
+"are important for some devices. Some proprietary software is included."
+msgstr ""
+"Els repositoris de tercers proporcionen accés a programari addicional de <a "
+"href='%s'>fonts externes</a> seleccionades, incloent aplicacions i "
+"controladors populars que són importants per a alguns dispositius. S'hi "
+"inclou programari propietari."
 
-#: ../gnome-initial-setup/pages/region/gis-region-page.ui.h:2
-msgid "Choose your country or region."
-msgstr "Trieu el vostre país o regió."
+#: gnome-initial-setup/pages/software/gis-software-page.c:131
+msgid ""
+"Third-party repositories provide access to additional software from selected "
+"external sources, including popular apps and drivers that are important for "
+"some devices. Some proprietary software is included."
+msgstr ""
+"Els repositoris de tercers proporcionen accés a programari addicional de "
+"fonts externes seleccionades, incloses aplicacions i controladors populars "
+"que són importants per a alguns dispositius. S'inclou algun programari "
+"propietari."
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:143
+msgid "_Disable Third-Party Repositories"
+msgstr "_Inhabilita repositoris de tercers"
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:148
+msgid "_Enable Third-Party Repositories"
+msgstr "_Habilita repositoris de tercers"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:213
+msgid "Setup Failed"
+msgstr "Ha fallat la configuració"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:217
+#, c-format
+msgid ""
+"Error Type: %s\n"
+"Message: %s"
+msgstr ""
+"Tipus d'error: %s\n"
+"Missatge: %s"
 
 #. Translators: the parameter here is the name of a distribution,
-#. * like "Fedora" or "Ubuntu". It falls back to "GNOME 3" if we can't
+#. * like "Fedora" or "Ubuntu". It falls back to "GNOME" if we can't
 #. * detect any distribution.
-#: ../gnome-initial-setup/pages/summary/gis-summary-page.c:304
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:249
 #, c-format
 msgid "_Start Using %s"
 msgstr "_Comenceu a utilitzar %s"
 
-#: ../gnome-initial-setup/pages/summary/gis-summary-page.c:334
-msgid "Ready to Go"
-msgstr "Llest"
+#. Translators: the parameter here is the name of a distribution,
+#. * like "Fedora" or "Ubuntu". It falls back to "GNOME" if we can't
+#. * detect any distribution.
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:256
+#, c-format
+msgid "%s is ready to be used."
+msgstr "%s està a punt per a ser usat."
 
-#: ../gnome-initial-setup/pages/summary/gis-summary-page.ui.h:1
-msgid "You’re ready to go!"
-msgstr "Tot a punt!"
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:280
+msgid "Setup Complete"
+msgstr "S'ha completat la configuració"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.ui:8
+msgid "All done!"
+msgstr "S'ha acabat!"
+
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:126
+msgid "Search cities"
+msgstr "Cerca ciutats"
+
+#. Recurse, adding the ADM1 name to the country name
+#. Translators: this is the name of a location followed by a region, for example:
+#. * 'London, United Kingdom'
+#. * You shouldn't need to translate this string unless the language has a different comma.
+#.
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:567
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:592
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
 
 #. Translators: "city, country"
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:236
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:282
 #, c-format
 msgctxt "timezone loc"
 msgid "%s, %s"
@@ -565,33 +700,38 @@ msgstr "%s, %s"
 #. Translators: UTC here means the Coordinated Universal Time.
 #. * %:::z will be replaced by the offset from UTC e.g. UTC+02
 #.
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:273
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:318
 msgid "UTC%:::z"
 msgstr "UTC%:::z"
 
 #. Translators: This is the time format used in 12-hour mode.
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:277
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:322
 msgid "%l:%M %p"
 msgstr "%l:%M %p"
 
 #. Translators: This is the time format used in 24-hour mode.
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:280
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:325
 msgid "%R"
 msgstr "%R"
 
 #. Translators: "timezone (utc shift)"
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:283
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:328
 #, c-format
 msgctxt "timezone map"
 msgid "%s (%s)"
 msgstr "%s (%s)"
 
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.c:423
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.ui.h:1
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:337
+#, c-format
+msgid "Current timezone: %s at %s; current time: %s"
+msgstr "Fus horari actual: %s a %s; hora actual: %s"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:502
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:16
 msgid "Time Zone"
 msgstr "Fus horari"
 
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.ui.h:2
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:17
 msgid ""
 "The time zone will be set automatically if your location can be found. You "
 "can also search for a city to set it yourself."
@@ -599,117 +739,76 @@ msgstr ""
 "El fus horari s'establirà automàticament si es pot determinar la vostra "
 "ubicació. Podeu també buscar una ciutat i configurar-lo vosaltres mateixos."
 
-#: ../gnome-initial-setup/pages/timezone/gis-timezone-page.ui.h:3
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:49
 msgid "Please search for a nearby city"
 msgstr "Cerqueu una ciutat propera"
 
-#. Translators: the parameter here is the name of a distribution,
-#. * like "Fedora" or "Ubuntu". It falls back to "GNOME" if we can't
-#. * detect any distribution.
+#. Translators: This is meant to be a warm, engaging welcome message,
+#. * like greeting somebody at the door. If the exclamation mark is not
+#. * suitable for this in your language you may replace it. The space
+#. * before the exclamation mark in this string is a typographical thin
+#. * space (U200a) to improve the spacing in the title, which you can
+#. * keep or remove. The %s is getting replaced with the name and version
+#. * of the OS, e.g. "GNOME 3.38"
 #.
-#: ../gnome-initial-setup/pages/software/gis-software-page.c:112
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.c:62
 #, c-format
+msgid "Welcome to %s !"
+msgstr "Vos donem la benvinguda a %s!"
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:4
+msgid "Setup"
+msgstr "Configuració"
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:32
 msgid ""
-"Proprietary software sources provide access to additional software, "
-"including web browsers and games. This software typically has restrictions "
-"on use and access to source code, and is not provided by %s."
+"Setup will guide you through making an account and enabling some features. "
+"We’ll have you up and running in no time."
 msgstr ""
-"Les fonts de programari de propietat proveïxen accés a programari "
-"addicional, incloent-hi navegadors web i jocs. Este programari té "
-"habitualment restriccions en el seu ús i en l'accés al seu codi font, i no "
-"està proveït per %s."
+"La configuració vos guiarà en la creació d'un compte i activació d'algunes "
+"funcions. En poc temps tindreu tot configurat."
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.c:245
-msgid "Software Sources"
-msgstr "Fonts de programari"
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:36
+msgid "_Start Setup"
+msgstr "_Inicia la configuració"
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.ui.h:1
-msgid "Additional Software Sources"
-msgstr "Fonts de programari addicionals"
+#: po/EXTRA_STRINGS.sh:1
+msgid "Force live user mode"
+msgstr "Força el mode d'usuari autònom"
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.ui.h:2
-msgid "<a href=\"more\">Find out more…</a>"
-msgstr "<a href=\"more\">Descobriu-ne més...</a>"
+#: po/EXTRA_STRINGS.sh:2
+msgid "Force OEM mode"
+msgstr "Força el mode OEM"
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.ui.h:3
-msgid "Proprietary Software Sources"
-msgstr "Fonts de programari de propietat"
+#: po/EXTRA_STRINGS.sh:3
+msgid "Try or Install?"
+msgstr "Provar o instal·lar?"
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.ui.h:4
+#: po/EXTRA_STRINGS.sh:4
+#, sh-format
 msgid ""
-"Proprietary software typically has restrictions on how it can be used and on "
-"access to source code. This prevents anyone but the software owner from "
-"inspecting, improving or learning from its code."
+"You can try a temporary version of ${NAME} without making changes to the "
+"computer. If you decide to install later, just launch the installer from the "
+"Activities view.\n"
+"\n"
+"        Alternatively, choose install to launch the installer."
 msgstr ""
-"El programari propietari té habitualment restriccions respecte a com pot ser "
-"utilitzat i en l'accés al seu codi font. Això impedeix a qualsevol persona "
-"que no siga el propietari inspeccionar-lo, millorar-lo o aprendre'n del seu "
-"codi."
+"Es pot provar temporalment una versió de ${NAME} sense fer cap canvi a "
+"l'ordinador. Si decidiu més tard de fer la instal·lació, simplement executeu "
+"l'instal·lador des de la vista d'Activitats.\n"
+"\n"
+"\tAlternativament, trieu instal·lar per iniciar l'instal·lador."
 
-#: ../gnome-initial-setup/pages/software/gis-software-page.ui.h:5
-msgid ""
-"In contrast, Free Software can be freely run, copied, distributed, studied "
-"and modified."
-msgstr ""
-"Per contra, el programari lliure pot ser lliurement usat, copiat, "
-"distribuït, estudiat i modificat."
+#: po/EXTRA_STRINGS.sh:7
+msgid "Install to Disk…"
+msgstr "Instal·la al disc…"
 
-#~ msgid "A user with the username ‘%s’ already exists."
-#~ msgstr "Ja existeix un usuari amb el nom d'usuari «%s»."
+#: po/EXTRA_STRINGS.sh:8
+#, sh-format
+msgid "Try ${NAME}"
+msgstr "Proveu ${NAME}"
 
-#~ msgid "This is a weak password."
-#~ msgstr "Aquesta contrasenya és feble."
-
-#~ msgid "_Verify"
-#~ msgstr "_Verifica"
-
-#~ msgctxt "Password hint"
-#~ msgid ""
-#~ "This is a weak password. Try to add more letters, numbers and symbols."
-#~ msgstr ""
-#~ "Aquesta contrasenya és feble. Afegiu-hi més lletres, nombres i símbols."
-
-#~ msgctxt "Password strength"
-#~ msgid "Strength: Weak"
-#~ msgstr "Seguretat: dèbil"
-
-#~ msgctxt "Password strength"
-#~ msgid "Strength: Low"
-#~ msgstr "Seguretat: baixa"
-
-#~ msgctxt "Password strength"
-#~ msgid "Strength: Medium"
-#~ msgstr "Seguretat: mitjana"
-
-#~ msgctxt "Password strength"
-#~ msgid "Strength: Good"
-#~ msgstr "Seguretat: bona"
-
-#~ msgctxt "Password strength"
-#~ msgid "Strength: High"
-#~ msgstr "Seguretat: alta"
-
-#~ msgid "Are these the right details? You can change them if you want."
-#~ msgstr "Són correctes aquestes dades? Podeu canviar-les si voleu."
-
-#~ msgid "You can review your online accounts (and add others) after setup."
-#~ msgstr ""
-#~ "Podeu revisar els comptes en línia (i afegir-ne de nous) després de la "
-#~ "configuració."
-
-#~ msgid ""
-#~ "Thank you for choosing %s.\n"
-#~ "We hope that you love it."
-#~ msgstr ""
-#~ "Gràcies per triar %s.\n"
-#~ "Esperem que us agradi!"
-
-#~ msgid ""
-#~ "We think that your time zone is %s. Press Next to continue or search for "
-#~ "a city to manually set the time zone."
-#~ msgstr ""
-#~ "La vostra zona horària deu ser %s. Premeu «Següent» per continuar o "
-#~ "cerqueu una ciutat per establir manualment la zona horària."
-
-#~ msgid "Cancel"
-#~ msgstr "Cancel·la"
+#: po/EXTRA_STRINGS.sh:9
+#, sh-format
+msgid "Install ${PRETTY_NAME}"
+msgstr "Instal·leu ${PRETTY_NAME}"
