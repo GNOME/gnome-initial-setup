@@ -5,11 +5,11 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-initial-setup master\n"
+"Project-Id-Version: gnome-initial-setup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-initial-setup/"
 "issues/\n"
-"POT-Creation-Date: 2026-11-25 13:08+0000\n"
-"PO-Revision-Date: 2026-04-24 06:19+0200\n"
+"POT-Creation-Date: 2026-11-25 11:06+0000\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 # desktop entry name
 #: data/gnome-initial-setup.desktop.in.in:2
-#: gnome-initial-setup/gis-driver.c:861
+#: gnome-initial-setup/gis-driver.c:851
 msgid "Initial Setup"
 msgstr "Prvotné nastavenie"
 
@@ -43,156 +43,169 @@ msgstr "_Späť"
 
 # GTK_BUTTON
 #: gnome-initial-setup/gis-assistant.c:396
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:263
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:273
 msgid "_Cancel"
 msgstr "_Zrušiť"
 
 # cmd desc
 #: gnome-initial-setup/gnome-initial-setup.c:280
 msgid "Force existing user mode"
-msgstr "Vynútiť režim existujúceho používateľa"
+msgstr "Vynúti režim existujúceho používateľa"
 
 # cmd desc
 #: gnome-initial-setup/gnome-initial-setup.c:294
 msgid "— GNOME initial setup"
 msgstr "— Prvotné nastavenie prostredia GNOME"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:181
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:182
 msgid "Failed to cache account"
 msgstr "Zlyhalo uloženie účtu do medzipamäte"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:231
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:234
 msgid "Failed to register account"
 msgstr "Zlyhala registrácia účtu"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:420
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:423
 msgid "No supported way to authenticate with this domain"
-msgstr "Pre túto doménu nie je podporovaný žiadny spôsob overenia totožnosti"
+msgstr "Žiadny spôsob overenia nie je pre túto doménu podporovaný"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:459
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:462
 msgid "Failed to join domain"
 msgstr "Zlyhalo pripojenie k doméne"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:526
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:529
 msgid "Failed to log into domain"
 msgstr "Zlyhalo prihlásenie do domény"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:12
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:12
 msgid "Enterprise Login"
 msgstr "Firemné prihlásenie"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:13
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:13
 msgid ""
 "Enterprise login allows an existing centrally managed user account to be "
 "used on this device. You can also use this account to access company "
 "resources on the internet."
-msgstr "Firemné prihlásenie umožňuje používať na tomto zariadení existujúci centrálne spravovaný používateľský účet. Tento účet môžete použiť aj na prístup k firemným prostriedkom cez internet."
+msgstr ""
+"Firemné prihlásenie umožňuje použiť na tomto zariadení centrálnu správu "
+"účtov. Tento účet môžete tiež použiť na prístup k firemným prostriedkom "
+"prostredníctvom internetu."
 
 # GtkLabel label
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:27
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:162
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:26
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:169
 msgid "_Domain"
 msgstr "_Doména"
 
 # GtkLabel label
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:40
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:88
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:39
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:86
 msgid "_Username"
-msgstr "_Používateľské meno"
+msgstr "_Meno používateľa"
 
 # GtkLabel label
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:53
-#: gnome-initial-setup/pages/password/gis-password-page.ui:31
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:52
+#: gnome-initial-setup/pages/password/gis-password-page.blp:22
 msgid "_Password"
 msgstr "_Heslo"
 
 # GtkLabel label
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:108
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:109
 msgid "Enterprise domain or realm name"
-msgstr "Názov firemnej domény alebo oblasti overovania"
+msgstr "Firemná doména alebo názov pôsobiska"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:135
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:126
+msgid "_Grant administrative privileges to first user"
+msgstr "_Udeliť prvému používateľovi oprávnenia správcu"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:142
 msgid "Domain Administrator Login"
 msgstr "Prihlásenie správcu domény"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:150
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:158
 msgid ""
 "In order to use enterprise logins, this computer needs to be enrolled in a "
 "domain. Please have your network administrator type the domain password "
 "here, and choose a unique computer name for your computer."
-msgstr "Ak chcete používať firemné prihlásenie, tento počítač musí byť zaradený do domény. Požiadajte správcu siete, aby sem zadal heslo domény a vybral jedinečný názov počítača."
+msgstr ""
+"Aby bolo možné použiť firemné prihlasovacie údaje, musí byť tento počítač "
+"zahrnutý v doméne. Prosím, požiadajte správcu siete, aby sem zadal heslo k "
+"doméne, a potom zvoľte jedinečný názov pre váš počítač."
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:188
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:196
 msgid "_Computer"
 msgstr "_Počítač"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:212
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:221
 msgid "Administrator _Name"
 msgstr "Me_no správcu"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:236
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:246
 msgid "Administrator Password"
 msgstr "Heslo správcu"
 
-#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:269
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.blp:279
 msgid "C_ontinue"
 msgstr "P_okračovať"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.c:318
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:338
 msgid "We need a few details to complete setup."
-msgstr "Na dokončenie nastavenia potrebujeme niekoľko údajov."
+msgstr "Pre dokončenie nastavenia je potrebných niekoľko údajov."
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.c:470
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:490
 #, c-format
 msgid "Failed to create user '%s': "
 msgstr "Zlyhalo vytvorenie používateľa „%s“: "
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.c:526
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:546
 msgid "Failed to create parent user: "
-msgstr "Nepodarilo sa vytvoriť účet rodiča: "
+msgstr "Nepodarilo sa vytvoriť rodičovský účet: "
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.c:575
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:595
 msgid "Administrator"
 msgstr "Správca"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:27
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:28
 msgid "Change Avatar"
-msgstr "Zmeniť profilový obrázok"
+msgstr "Zmeniť podobizeň"
 
 # button
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:45
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:47
 msgid "Remove Avatar"
-msgstr "Odstrániť profilový obrázok"
+msgstr "Odstrániť podobizeň"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:63
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:64
 #: gnome-initial-setup/pages/account/gis-account-page.c:274
 msgid "About You"
 msgstr "Osobné údaje"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:64
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:65
 msgid "Please provide a name and username. You can choose a picture too."
-msgstr "Zadajte celé meno a používateľské meno. Môžete si vybrať aj obrázok."
+msgstr ""
+"Prosím, poskytnite meno a používateľské meno. Taktiež môžete zvoliť obrázok."
 
 # GtkLabel label
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:74
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:73
 msgid "_Full Name"
 msgstr "_Celé meno"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:121
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:117
 msgid "Set up _parental controls for this user"
 msgstr "Nastaviť _rodičovskú kontrolu pre tohto používateľa"
 
-#: gnome-initial-setup/pages/account/gis-account-page-local.ui:122
+#: gnome-initial-setup/pages/account/gis-account-page-local.blp:118
 msgid "For use by a parent or supervisor, who must set up their own password."
-msgstr "Určené pre rodiča alebo dohliadajúcu osobu, ktorá si musí nastaviť vlastné heslo."
+msgstr ""
+"Pre použitie rodičom alebo administrátorom, ktorí musia nastaviť svoje "
+"vlastné heslo."
 
-#: gnome-initial-setup/pages/account/gis-account-page.ui:32
+#: gnome-initial-setup/pages/account/gis-account-page.blp:23
 msgid "_Enterprise Login"
 msgstr "_Firemné prihlásenie"
 
-#: gnome-initial-setup/pages/account/gis-account-page.ui:41
+#: gnome-initial-setup/pages/account/gis-account-page.blp:31
 msgid "Go online to set up Enterprise Login."
-msgstr "Ak chcete nastaviť firemné prihlásenie, pripojte sa na internet."
+msgstr "Na nastavenie firemného prihlásenia prejdite do režimu online."
 
 #: gnome-initial-setup/pages/account/um-realm-manager.c:310
 msgid "Cannot automatically join this type of domain"
@@ -201,7 +214,7 @@ msgstr "Nedá sa automaticky pripojiť k tomuto typu domény"
 #: gnome-initial-setup/pages/account/um-realm-manager.c:374
 #, c-format
 msgid "No such domain or realm found"
-msgstr "Nenašla sa taká doména ani oblasť overovania"
+msgstr "Nenašla sa žiadna taká doména ani pôsobisko"
 
 #: gnome-initial-setup/pages/account/um-realm-manager.c:788
 #: gnome-initial-setup/pages/account/um-realm-manager.c:802
@@ -211,7 +224,7 @@ msgstr "Nedá sa prihlásiť ako používateľ %s z domény %s"
 
 #: gnome-initial-setup/pages/account/um-realm-manager.c:794
 msgid "Invalid password, please try again"
-msgstr "Neplatné heslo. Skúste to znova."
+msgstr "Neplatné heslo. Prosím, skúste to znovu"
 
 #: gnome-initial-setup/pages/account/um-realm-manager.c:807
 #, c-format
@@ -220,78 +233,85 @@ msgstr "Nepodarilo sa pripojiť k doméne %s: %s"
 
 #: gnome-initial-setup/pages/account/um-utils.c:145
 msgid "Sorry, that user name isn’t available. Please try another."
-msgstr "Toto používateľské meno nie je dostupné. Skúste iné."
+msgstr ""
+"Prepáčte, ale toto meno používateľa nie je dostupné. Prosím, skúste iné."
 
 #: gnome-initial-setup/pages/account/um-utils.c:148
 #, c-format
 msgid "The username is too long."
-msgstr "Používateľské meno je príliš dlhé."
+msgstr "Meno používateľa je príliš dlhé."
 
 #: gnome-initial-setup/pages/account/um-utils.c:151
 msgid "The username must start with a lower case letter from a-z."
-msgstr "Používateľské meno musí začínať malým písmenom a až z (bez diakritiky)."
+msgstr "Meno používateľa musí začínať malým písmenom a-z (bez diakritiky)."
 
 #: gnome-initial-setup/pages/account/um-utils.c:154
 msgid "That username isn’t available. Please try another."
-msgstr "Toto používateľské meno nie je dostupné. Skúste iné."
+msgstr "Toto meno používateľa nie je dostupné. Prosím, skúste iné."
 
 #: gnome-initial-setup/pages/account/um-utils.c:157
 msgid ""
 "The username should only consist of lower case letters from a-z, digits, and "
 "the following characters: - _"
-msgstr "Používateľské meno by malo obsahovať iba malé písmená a až z, číslice a znaky: - _"
+msgstr ""
+"Meno používateľa musí pozostávať iba z malých a veľkých písmen a-z, číslic a "
+"z nasledovných znakov: - _"
 
 # GtkLabel label
 #: gnome-initial-setup/pages/account/um-utils.c:161
 msgid "This will be used to name your home folder and can’t be changed."
-msgstr "Použije sa ako názov vášho domovského priečinka a nebude ho možné zmeniť."
+msgstr ""
+"Toto sa použije ako názov vášho domovského priečinka a nebude možné ho "
+"zmeniť."
 
 # gtk button
-#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:261
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:249
 msgid "Preview"
 msgstr "Náhľad"
 
 # tooltip
-#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:329
-#: gnome-initial-setup/pages/language/cc-language-chooser.c:240
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:319
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:322
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:220
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:223
 msgid "More…"
 msgstr "Viac…"
 
 #. Translators: a search for input methods or keyboard layouts
 #. * did not yield any results
 #.
-#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:351
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:336
 msgid "No inputs found"
 msgstr "Nenašli sa žiadne zdroje vstupu"
 
 # nazov zalozky
-#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.c:502
-#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:16
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.c:507
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.blp:13
 msgid "Typing"
 msgstr "Písanie"
 
 # label
-#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:17
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.blp:14
 msgid "Select your keyboard layout or an input method."
 msgstr "Vyberte rozloženie klávesnice alebo metódu vstupu."
 
 # placeholder text
-#: gnome-initial-setup/pages/keyboard/input-chooser.ui:8
+#: gnome-initial-setup/pages/keyboard/input-chooser.blp:8
 msgid "Search keyboards and input methods"
 msgstr "Vyhľadajte klávesnice a metódy vstupu"
 
-#: gnome-initial-setup/pages/language/cc-language-chooser.c:260
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:234
 msgid "No languages found"
 msgstr "Nenašli sa žiadne jazyky"
 
 #: gnome-initial-setup/pages/language/gis-language-page.c:274
-#: gnome-initial-setup/pages/language/gis-language-page.ui:14
+#: gnome-initial-setup/pages/language/gis-language-page.blp:12
 msgid "Welcome"
 msgstr "Vitajte"
 
-#: gnome-initial-setup/pages/language/gis-language-page.ui:41
+#: gnome-initial-setup/pages/language/gis-language-page.blp:38
 msgid "Select a language from the list, or search for a specific language."
-msgstr "Vyberte jazyk zo zoznamu alebo vyhľadajte konkrétny jazyk."
+msgstr "Vyberte jazyk zo zoznamu, alebo vyhľadajte konkrétny jazyk."
 
 #. Translators: This is meant to be a warm, engaging welcome message,
 #. * like greeting somebody at the door. If the exclamation mark is not
@@ -302,11 +322,11 @@ msgid "Welcome!"
 msgstr "Vitajte!"
 
 # placeholder text
-#: gnome-initial-setup/pages/language/language-chooser.ui:11
+#: gnome-initial-setup/pages/language/language-chooser.blp:12
 msgid "Search languages"
 msgstr "Vyhľadajte jazyky"
 
-#: gnome-initial-setup/pages/language/language-chooser.ui:21
+#: gnome-initial-setup/pages/language/language-chooser.blp:22
 msgid "Available languages"
 msgstr "Dostupné jazyky"
 
@@ -317,7 +337,7 @@ msgstr "Iný…"
 
 #: gnome-initial-setup/pages/network/gis-network-page.c:419
 msgid "Wireless networking is disabled"
-msgstr "Bezdrôtové siete sú vypnuté"
+msgstr "Bezdrôtové siete sú zakázané"
 
 #: gnome-initial-setup/pages/network/gis-network-page.c:426
 msgid "Checking for available wireless networks"
@@ -328,21 +348,23 @@ msgstr "Kontrolujú sa dostupné bezdrôtové siete"
 msgid "Network"
 msgstr "Sieť"
 
-#: gnome-initial-setup/pages/network/gis-network-page.ui:15
+#: gnome-initial-setup/pages/network/gis-network-page.blp:13
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: gnome-initial-setup/pages/network/gis-network-page.ui:16
+#: gnome-initial-setup/pages/network/gis-network-page.blp:14
 msgid ""
 "Connecting to the internet helps you get new apps, information, and other "
 "upgrades. It also helps set the time and your location automatically."
-msgstr "Pripojenie na internet vám pomôže získať nové aplikácie, informácie a ďalšie aktualizácie. Umožní tiež automaticky nastaviť čas a určiť vašu polohu."
+msgstr ""
+"Pripojenie na internet vám pomôže získať nové aplikácie, informácie a iné "
+"aktualizácie. Tiež pomôže automaticky nastaviť čas a vaše umiestnenie."
 
-#: gnome-initial-setup/pages/network/gis-network-page.ui:57
+#: gnome-initial-setup/pages/network/gis-network-page.blp:55
 msgid "No wireless available"
 msgstr "Bezdrôtová sieť nie je dostupná"
 
-#: gnome-initial-setup/pages/network/gis-network-page.ui:70
+#: gnome-initial-setup/pages/network/gis-network-page.blp:68
 msgid "Turn On"
 msgstr "Zapnúť"
 
@@ -382,7 +404,7 @@ msgstr "Nastavte rodičovské heslo"
 #: gnome-initial-setup/pages/password/gis-password-page.c:107
 #, c-format
 msgid "This password will control access to the parental controls for %s."
-msgstr "Toto heslo bude chrániť prístup k nastaveniam rodičovskej kontroly používateľa %s."
+msgstr "Toto heslo bude ovládať prístup k rodičovskej kontrole dieťaťa %s."
 
 # GtkLabel label
 #: gnome-initial-setup/pages/password/gis-password-page.c:301
@@ -401,16 +423,16 @@ msgid "Password"
 msgstr "Heslo"
 
 # GtkLabel label
-#: gnome-initial-setup/pages/password/gis-password-page.ui:71
+#: gnome-initial-setup/pages/password/gis-password-page.blp:60
 msgid "_Confirm Password"
 msgstr "_Potvrdiť heslo"
 
 # GtkLabel label
-#: gnome-initial-setup/pages/password/gis-password-page.ui:98
+#: gnome-initial-setup/pages/password/gis-password-page.blp:86
 msgid "Password _Hint"
 msgstr "Pomôcka pre _heslo"
 
-#: gnome-initial-setup/pages/password/gis-password-page.ui:109
+#: gnome-initial-setup/pages/password/gis-password-page.blp:96
 msgid "Password hint will be shown in case you forget your password."
 msgstr "V prípade, že zabudnete svoje heslo, zobrazí sa pomôcka pre heslo."
 
@@ -448,7 +470,7 @@ msgstr ""
 #: gnome-initial-setup/pages/password/pw-utils.c:89
 msgctxt "Password hint"
 msgid "This is a weak password. Try to avoid using your name in the password."
-msgstr "Toto heslo je slabé. Skúste sa vyhnúť použitiu svojho mena v hesle."
+msgstr "Toto heslo je slabé. Skúste sa vyhnúť použitiu vášho mena v hesle."
 
 #: gnome-initial-setup/pages/password/pw-utils.c:91
 msgctxt "Password hint"
@@ -497,7 +519,9 @@ msgctxt "Password hint"
 msgid ""
 "This is a weak password. Try to use a mixture of letters, numbers and "
 "punctuation."
-msgstr "Toto heslo je slabé. Skúste použiť kombináciu písmen, číslic a interpunkčných znamienok."
+msgstr ""
+"Toto heslo je slabé. Skúste použiť zmiešanie písmen, číslic a interpunkčných "
+"znamienok."
 
 #: gnome-initial-setup/pages/password/pw-utils.c:109
 msgctxt "Password hint"
@@ -509,12 +533,15 @@ msgctxt "Password hint"
 msgid ""
 "This is a weak password. Try to avoid repeating the same type of character: "
 "you need to mix up letters, numbers and punctuation."
-msgstr "Toto heslo je slabé. Skúste sa vyhnúť opakovaniu rovnakého typu znakov: kombinujte písmená, číslice a interpunkčné znamienka."
+msgstr ""
+"Toto heslo je slabé. Skúste sa vyhnúť opakovaniu toho istého znaku: musíte "
+"premiešať písmená, číslice a interpunkčné znamienka."
 
 #: gnome-initial-setup/pages/password/pw-utils.c:113
 msgctxt "Password hint"
 msgid "This is a weak password. Try to avoid sequences like 1234 or abcd."
-msgstr "Toto heslo je slabé. Skúste sa vyhnúť postupnostiam, ako sú 1234 alebo abcd."
+msgstr ""
+"Toto heslo je slabé. Skúste sa vyhnúť postupnosti ako sú 1234 alebo abcd."
 
 #: gnome-initial-setup/pages/password/pw-utils.c:115
 msgctxt "Password hint"
@@ -528,7 +555,7 @@ msgstr ""
 #: gnome-initial-setup/pages/password/pw-utils.c:117
 msgctxt "Password hint"
 msgid "Mix uppercase and lowercase and try to use a number or two."
-msgstr "Kombinujte malé a veľké písmená a skúste použiť jednu alebo dve číslice."
+msgstr "Pomiešajte malé a veľké písmená a použite zopár číslic."
 
 #: gnome-initial-setup/pages/password/pw-utils.c:119
 msgctxt "Password hint"
@@ -541,12 +568,12 @@ msgstr ""
 #. TRANSLATORS: this string describes a password as being poor
 #: gnome-initial-setup/pages/password/pw-utils.c:146
 msgid "poor"
-msgstr "veľmi slabé"
+msgstr "slabé"
 
 #. TRANSLATORS: this string describes a password as being weak
 #: gnome-initial-setup/pages/password/pw-utils.c:150
 msgid "weak"
-msgstr "slabé"
+msgstr "stredné"
 
 #. TRANSLATORS: this string describes a password as being strong
 #: gnome-initial-setup/pages/password/pw-utils.c:154
@@ -587,24 +614,24 @@ msgid "Allows apps to determine your geographical location."
 msgstr "Umožňujú aplikáciám zistiť vašu geografickú polohu."
 
 #: gnome-initial-setup/pages/privacy/gis-privacy-page.c:172
-#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:15
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.blp:11
 msgid "Privacy"
 msgstr "Súkromie"
 
-#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:33
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.blp:28
 msgid "Location Services"
 msgstr "Služby umiestnenia"
 
-#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:65
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.blp:57
 msgid "Automatic Problem Reporting"
 msgstr "Automatické hlásenie problémov"
 
-#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:97
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.blp:85
 msgid "Privacy controls can be changed at any time from the Settings app."
 msgstr "Nastavenia súkromia sa dajú kedykoľvek zmeniť v aplikácii Nastavenia."
 
 #: gnome-initial-setup/pages/software/gis-software-page.c:127
-#: gnome-initial-setup/pages/software/gis-software-page.ui:11
+#: gnome-initial-setup/pages/software/gis-software-page.blp:9
 msgid "Third-Party Repositories"
 msgstr "Repozitáre tretích strán"
 
@@ -673,8 +700,8 @@ msgstr "Systém %s je pripravený na používanie."
 msgid "Setup Complete"
 msgstr "Nastavenie je dokončené"
 
-#: gnome-initial-setup/pages/summary/gis-summary-page.ui:8
-msgid "All done!"
+#: gnome-initial-setup/pages/summary/gis-summary-page.blp:8
+msgid "All Done!"
 msgstr "Všetko je hotové!"
 
 # placeholder text
@@ -727,15 +754,15 @@ msgstr "%s (%s)"
 #: gnome-initial-setup/pages/timezone/gis-timezone-page.c:337
 #, c-format
 msgid "Current timezone: %s at %s; current time: %s"
-msgstr "Aktuálne časové pásmo: %s v lokalite %s; aktuálny čas: %s"
+msgstr "Aktuálna časová zóna: %s v lokalite %s; aktuálny čas: %s"
 
 # GtkLabel label
 #: gnome-initial-setup/pages/timezone/gis-timezone-page.c:502
-#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:16
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.blp:17
 msgid "Time Zone"
 msgstr "Časové pásmo"
 
-#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:17
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.blp:18
 msgid ""
 "The time zone will be set automatically if your location can be found. You "
 "can also search for a city to set it yourself."
@@ -743,7 +770,7 @@ msgstr ""
 "Časové pásmo sa nastaví automaticky, ak sa podarí určiť vašu polohu. Rovnako "
 "môžete vyhľadať a nastaviť mesto ručne."
 
-#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:49
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.blp:48
 msgid "Please search for a nearby city"
 msgstr "Vyhľadajte blízke mesto"
 
@@ -760,25 +787,27 @@ msgstr "Vyhľadajte blízke mesto"
 msgid "Welcome to %s !"
 msgstr "Vitajte v systéme %s !"
 
-#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:4
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.blp:5
 msgid "Setup"
 msgstr "Nastavenie"
 
-#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:32
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.blp:31
 msgid ""
 "Setup will guide you through making an account and enabling some features. "
 "We’ll have you up and running in no time."
-msgstr "Nastavenie vás prevedie vytvorením účtu a povolením niektorých funkcií. O chvíľu budete môcť začať pracovať."
+msgstr ""
+"Nastavenie vás prevedie vytvorením účtu a povolením niektorých funkcií. V "
+"priebehu okamihu vám pomôžeme zahájiť vašu prácu."
 
 # desktop entry name
-#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:36
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.blp:35
 msgid "_Start Setup"
 msgstr "_Začať nastavovať"
 
 # cmd desc
 #: po/EXTRA_STRINGS.sh:1
 msgid "Force live user mode"
-msgstr "Vynútiť režim používateľa živého systému"
+msgstr "Vynútiť režim živého používateľa"
 
 #: po/EXTRA_STRINGS.sh:2
 msgid "Force OEM mode"
